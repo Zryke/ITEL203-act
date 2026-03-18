@@ -1,0 +1,159 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    /* --- BODY BACKGROUND --- */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                      url("bg photo.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    /* ------------------------ */
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    margin: 0;
+}
+
+.container {
+    width: 420px;
+    background: rgba(255, 255, 255, 0.95); 
+    backdrop-filter: blur(5px); 
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+    overflow: hidden;
+}
+
+.form-header {
+    position: relative;
+    height: 160px;
+    background: #e9ecef;
+}
+
+.header-bg-photo {
+    width: 100%;
+    height: 110px;
+    overflow: hidden;
+}
+
+.header-bg-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-pic-box {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90px;
+    height: 90px;
+    background: white;
+    border-radius: 50%;
+    border: 4px solid white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.profile-pic-box img {
+    width: 85%;
+    height: 85%;
+    object-fit: contain;
+}
+
+.form-content {
+    padding: 20px 30px 30px 30px;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 0;
+    color: #333;
+    font-size: 22px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    font-size: 13px;
+    color: #444;
+    margin-bottom: 5px;
+}
+
+input[type="text"], 
+input[type="password"], 
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+.input-container {
+    display: flex;
+    gap: 5px;
+}
+
+.eye-btn {
+    padding: 0 10px;
+    background: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 11px;
+}
+
+.checkbox-row, .radio-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 5px;
+    font-size: 13px;
+}
+
+#strength-meter {
+    height: 5px;
+    background: #eee;
+    margin-top: 8px;
+    border-radius: 2px;
+}
+
+#strength-meter div {
+    height: 100%;
+    width: 0;
+    transition: 0.4s;
+}
+
+#submitBtn {
+    width: 100%;
+    padding: 12px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+#submitBtn:hover { background: #0056b3; }
+
+.error {
+    color: #d9534f;
+    font-size: 11px;
+    margin-top: 3px;
+    display: block;
+    font-weight: bold;
+}
+
+input:disabled { background: #f8f9fa; cursor: not-allowed; }
